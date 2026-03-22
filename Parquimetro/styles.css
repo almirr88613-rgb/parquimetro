@@ -1,0 +1,5 @@
+body { font-family: sans-serif; display: flex; justify-content: center; padding: 50px; background-color: #f4f4f4; }
+.container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+input, button { padding: 10px; margin: 5px 0; width: 100%; box-sizing: border-box; }
+button { cursor: pointer; background: #6200ee; color: white; border: none; font-weight: bold; }
+#resultado { margin-top: 20px; color: #333; }
